@@ -1,0 +1,15 @@
+{
+  "model_name": "onion_leaf_disease_mobilenetv2",
+  "framework": "pytorch",
+  "input_size": [224, 224],
+  "num_classes": 5,
+  "classes": [
+    "Healthy",
+    "Purple Blotch",
+    "Downy Mildew",
+    "Stemphylium Blight",
+    "Botrytis Blight"
+  ],
+  "training_status": "not_trained_no_local_dataset",
+  "notes": "Place verified, license-checked onion leaf images in datasets/raw/<class_name>/ and run train.py before switching AI_PROVIDER=local_model."
+}
